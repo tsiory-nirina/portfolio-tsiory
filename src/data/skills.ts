@@ -1,0 +1,25 @@
+import type { Skill } from "@/types";
+
+export const skills: Skill[] = [
+  { name: "React.js", category: "Développement", level: 92 },
+  { name: "Next.js", category: "Développement", level: 90 },
+  { name: "TypeScript", category: "Développement", level: 88 },
+  { name: "JavaScript", category: "Développement", level: 93 },
+  { name: "Vue.js", category: "Développement", level: 85 },
+  { name: "Tailwind CSS", category: "Développement", level: 95 },
+  { name: "Node.js", category: "Développement", level: 80 },
+  { name: "PostgreSQL", category: "Développement", level: 78 },
+  { name: "MySQL", category: "Développement", level: 75 },
+  { name: "REST API", category: "Développement", level: 85 },
+  { name: "UI/UX Design", category: "Design & Création Visuelle", level: 94 },
+  { name: "Branding", category: "Design & Création Visuelle", level: 92 },
+  { name: "Design System", category: "Design & Création Visuelle", level: 90 },
+  { name: "Wireframing", category: "Design & Création Visuelle", level: 91 },
+  { name: "Prototypage", category: "Design & Création Visuelle", level: 93 },
+  { name: "Logo Design", category: "Design & Création Visuelle", level: 95 },
+  { name: "Poster Design", category: "Design & Création Visuelle", level: 90 },
+  { name: "Packaging Design", category: "Design & Création Visuelle", level: 88 },
+  { name: "Adobe XD", category: "Design & Création Visuelle", level: 92 },
+  { name: "Photoshop", category: "Design & Création Visuelle", level: 90 },
+  { name: "Illustrator", category: "Design & Création Visuelle", level: 91 },
+];

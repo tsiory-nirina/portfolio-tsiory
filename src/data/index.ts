@@ -1,0 +1,10 @@
+export { navigation } from "./navigation";
+export { profile } from "./profile";
+export { profileWorlds } from "./profileWorlds";
+export { skills } from "./skills";
+export { projects, getProjectBySlug } from "./projects";
+export { designs, designFilters } from "./designs";
+export { processSteps } from "./process";
+export { experience } from "./experience";
+export { services } from "./services";
+export { socials } from "./socials";
